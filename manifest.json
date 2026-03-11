@@ -1,0 +1,41 @@
+{
+  "name": "Smart Mute Tabs",
+  "description": "Mute otomatis dan manual untuk tab yang bersuara",
+  "version": "1.0",
+  "manifest_version": 3,
+
+  "permissions": [
+    "tabs",
+    "windows",
+    "commands"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_title": "Mute Toggle"
+  },
+
+  "commands": {
+    "mute_toggle": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+M"
+      },
+      "description": "Toggle mute tab aktif"
+    },
+    "mute_all": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+A"
+      },
+      "description": "Mute semua tab"
+    },
+    "moveTabToNextWindow": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+N"
+      },
+      "description": "Pindahkan tab ke window berikutnya"
+    }
+  }
+}
